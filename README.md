@@ -6,6 +6,32 @@ It inspects both single Python files (**Quick Review**) and multi-file `.zip` re
 
 ---
 
+## Screenshots
+
+### Landing Page
+| Hero & Workspace Preview | Static AST & AI Capabilities |
+| :---: | :---: |
+| ![Landing Hero](docs/screenshots/01-landing-hero.jpg) | ![Landing Features](docs/screenshots/02-landing-features.png) |
+
+| Safe ZIP Ingestion & Workflow | Call to Action & Footer |
+| :---: | :---: |
+| ![Landing Workflow](docs/screenshots/03-landing-workflow.png) | ![Landing CTA](docs/screenshots/04-landing-cta.png) |
+
+### Application Workspace
+| Dashboard Overview | Quick Review (Single-File Analyzer) |
+| :---: | :---: |
+| ![Dashboard](docs/screenshots/05-dashboard.png) | ![Quick Review](docs/screenshots/06-quick-review.png) |
+
+| Full Project ZIP Upload | Project Analysis Results |
+| :---: | :---: |
+| ![Full Project Review](docs/screenshots/07-project-review.png) | ![Project Analysis Results](docs/screenshots/08-analysis-results.png) |
+
+| Review History |
+| :---: |
+| ![Review History](docs/screenshots/09-review-history.png) |
+
+---
+
 ## Architecture Overview
 
 ```text
