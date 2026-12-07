@@ -1,0 +1,44 @@
+# Environment secrets (keep .env.example templates tracked)
+.env
+.env.*
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Python
+.venv/
+venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Node / Vite / TypeScript
+node_modules/
+frontend/node_modules/
+dist/
+dist-ssr/
+frontend/dist/
+*.tsbuildinfo
+*.local
+
+# Logs & temporary files
+*.log
+reviewai_upload_*.zip
+reviewai_zip_*/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

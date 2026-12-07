@@ -1,0 +1,50 @@
+<!-- Stitch Design System Component: Table (Navigation) -->
+
+<!-- Variant: Standard &amp; Interactive -->
+
+<!-- COMPONENT: table-interactive -->
+    <div
+      data-component-id="table-interactive"
+      data-component-type="table"
+      data-component-variant="interactive"
+      class="bg-surface-container border border-outline-variant rounded-lg overflow-hidden"
+    >
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-surface-container-high border-b border-outline-variant">
+              <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-variant">
+                <span data-design-text-token="label-md">Project</span>
+              </th>
+              <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-variant">
+                <span data-design-text-token="label-md">Files</span>
+              </th>
+              <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-variant">
+                <span data-design-text-token="label-md">Issues</span>
+              </th>
+              <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-variant">
+                <span data-design-text-token="label-md">Status</span>
+              </th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-outline-variant">
+            <tr class="hover:bg-surface-container-high transition-colors duration-state-change">
+              <td class="px-4 py-3">
+                <span class="font-title text-title-sm text-on-surface" data-design-text-token="title-sm">fastapi-auth-service</span>
+              </td>
+              <td class="px-4 py-3 tabular-nums">
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">42</span>
+              </td>
+              <td class="px-4 py-3 tabular-nums">
+                <span class="font-body text-body-sm text-error-text" data-design-text-token="body-sm">3 critical · 7 high</span>
+              </td>
+              <td class="px-4 py-3">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">Completed</span>
+                </span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>

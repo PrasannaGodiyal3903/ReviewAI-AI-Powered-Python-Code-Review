@@ -1,0 +1,77 @@
+<!-- Stitch Design System Component: Card (Containment) -->
+
+<!-- Variant: Outlined (metric &amp; Summary) -->
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: card-elevated -->
+      <article
+        data-component-id="card-elevated"
+        data-component-type="card"
+        data-component-variant="outlined"
+        class="bg-surface-container border border-outline-variant rounded-lg p-5 flex flex-col gap-3"
+      >
+        <header class="flex items-center justify-between gap-2">
+          <h3 class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Total reviews</h3>
+          <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">fact_check</span>
+        </header>
+        <div class="flex items-baseline justify-between gap-3">
+          <p class="font-display text-display-lg text-on-surface tabular-nums" data-design-text-token="display-lg">1,284</p>
+          <span class="font-label text-label-sm text-success-text tabular-nums" data-design-text-token="label-sm">+14.2% vs last 30d</span>
+        </div>
+      </article>
+    </div>
+
+<!-- Variant: Action -->
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: card-action -->
+      <article
+        data-component-id="card-action"
+        data-component-type="card"
+        data-component-variant="action"
+        class="bg-surface-container border border-outline-variant rounded-lg p-5 flex flex-col justify-between gap-4"
+      >
+        <header class="flex flex-col gap-1">
+          <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Unvalidated SQL query construction</h3>
+          <p class="font-code text-code-sm text-on-surface-variant" data-design-text-token="code-sm">src/db/queries.py · L84–L91</p>
+        </header>
+        <div>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+            User-controlled identifier is interpolated directly into an f-string SQL statement instead of parameterized binding.
+          </p>
+        </div>
+        <footer class="pt-3 border-t border-outline-variant flex items-center justify-end gap-3">
+          <button type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-surface-container-high text-on-surface border border-outline-variant hover:bg-surface-container-highest transition-colors duration-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Inspect finding</span>
+          </button>
+        </footer>
+      </article>
+    </div>
+
+<!-- Variant: Interactive -->
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: card-interactive -->
+      <a
+        href="#"
+        data-component-id="card-interactive"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="bg-surface-container border border-outline-variant rounded-lg p-5 flex flex-col gap-3 hover:bg-surface-container-high hover:border-outline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-accent transition-colors duration-state-change ease-state-change"
+      >
+        <header class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-primary-container text-on-primary-container">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
+            </span>
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Quick Python review</h3>
+          </div>
+          <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">arrow_forward</span>
+        </header>
+        <div>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+            Paste a single Python module or snippet for instant AST and security analysis.
+          </p>
+        </div>
+      </a>
+    </div>

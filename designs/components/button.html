@@ -1,0 +1,94 @@
+<!-- Stitch Design System Component: Button (Actions) -->
+
+<!-- Variant: Primary &amp; Secondary -->
+
+<div class="flex flex-wrap items-center gap-6 bg-surface-container border border-outline-variant rounded-lg p-6">
+      <div class="flex flex-col items-start gap-2">
+        <span class="font-label text-label-sm text-on-surface-variant">Primary</span>
+        <!-- COMPONENT: button-primary -->
+        <button
+          data-component-id="button-primary"
+          data-component-type="button"
+          data-component-variant="primary"
+          type="button"
+          class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-primary text-on-primary hover:bg-primary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-accent transition-colors duration-state-change ease-state-change disabled:opacity-50 disabled:pointer-events-none"
+        >
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Run analysis</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col items-start gap-2">
+        <span class="font-label text-label-sm text-on-surface-variant">Primary Disabled</span>
+        <!-- COMPONENT: button-primary-disabled -->
+        <button
+          data-component-id="button-primary-disabled"
+          data-component-type="button"
+          data-component-variant="primary"
+          type="button"
+          disabled
+          class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-primary text-on-primary opacity-50 pointer-events-none"
+        >
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Run analysis</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col items-start gap-2">
+        <span class="font-label text-label-sm text-on-surface-variant">Secondary</span>
+        <!-- COMPONENT: button-secondary -->
+        <button
+          data-component-id="button-secondary"
+          data-component-type="button"
+          data-component-variant="secondary"
+          type="button"
+          class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-surface-container-high text-on-surface border border-outline-variant hover:bg-surface-container-highest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-accent transition-colors duration-state-change ease-state-change"
+        >
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Export SARIF</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col items-start gap-2">
+        <span class="font-label text-label-sm text-on-surface-variant">Tertiary / Ghost</span>
+        <!-- COMPONENT: button-tertiary -->
+        <button
+          data-component-id="button-tertiary"
+          data-component-type="button"
+          data-component-variant="tertiary"
+          type="button"
+          class="inline-flex items-center justify-center gap-2 px-3 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-accent transition-colors duration-state-change ease-state-change"
+        >
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Clear editor</span>
+        </button>
+      </div>
+    </div>
+
+<!-- Variant: Icon -->
+
+<div class="flex flex-wrap items-center gap-4 bg-surface-container border border-outline-variant rounded-lg p-6">
+      <!-- COMPONENT: button-icon -->
+      <button
+        data-component-id="button-icon"
+        data-component-type="button"
+        data-component-variant="icon"
+        type="button"
+        aria-label="Copy code snippet"
+        class="inline-flex items-center justify-center w-8 h-8 rounded bg-surface-container-high text-on-surface-variant border border-outline-variant hover:text-on-surface hover:bg-surface-container-highest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-accent transition-colors duration-state-change ease-state-change"
+      >
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">content_copy</span>
+      </button>
+    </div>
+
+<!-- Variant: With Icon -->
+
+<div class="flex flex-wrap items-center gap-4 bg-surface-container border border-outline-variant rounded-lg p-6">
+      <!-- COMPONENT: button-with-icon -->
+      <button
+        data-component-id="button-with-icon"
+        data-component-type="button"
+        data-component-variant="with-icon"
+        type="button"
+        class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-primary text-on-primary hover:bg-primary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-accent transition-colors duration-state-change ease-state-change"
+      >
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">play_arrow</span>
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">Analyze Python file</span>
+      </button>
+    </div>

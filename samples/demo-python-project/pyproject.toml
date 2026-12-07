@@ -1,0 +1,5 @@
+[project]
+name = "demo-python-project"
+version = "0.1.0"
+description = "Sample Python web service for ReviewAI demonstration."
+requires-python = ">=3.12"

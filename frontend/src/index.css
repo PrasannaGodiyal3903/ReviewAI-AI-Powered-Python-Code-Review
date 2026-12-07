@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #111318;
+    color: #e2e2e9;
+    font-family: "Instrument Sans", sans-serif;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+/* Exact Python syntax highlight tokens from Stitch FindingDetails.html */
+.tok-kw {
+  color: #9aa4ff;
+}
+.tok-fn {
+  color: #dfe0ff;
+}
+.tok-str {
+  color: #86efac;
+}
+.tok-cm {
+  color: #8b90a3;
+  font-style: italic;
+}
+.tok-type {
+  color: #ffb867;
+}
+
+/* Landing page tokens preserved from Stitch LandingPageRedesign.html */
+.augment-canvas {
+  background-color: #101214;
+  background-image: radial-gradient(
+    ellipse 70% 42% at 50% 0%,
+    rgba(148, 163, 184, 0.08),
+    transparent 70%
+  );
+}
+
+.hero-headline {
+  font-size: clamp(38px, 5.4vw, 72px);
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+  font-weight: 300;
+}
+
+.ide-shadow {
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
